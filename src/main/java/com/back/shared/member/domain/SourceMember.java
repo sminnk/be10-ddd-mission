@@ -1,4 +1,4 @@
-package com.back.shared.post.member.out.domain;
+package com.back.shared.member.domain;
 
 
 import jakarta.persistence.EntityListeners;
